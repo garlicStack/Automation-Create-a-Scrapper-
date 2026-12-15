@@ -24,6 +24,9 @@ dependencies {
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
     implementation 'org.seleniumhq.selenium:selenium-java:4.21.0'
 
+
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.2'
+
 }
 
 buildDir = 'build'
@@ -57,7 +60,9 @@ test {
 
 }
 
-mainClassName = 'demo.App'
+ application {
+    mainClass = 'demo.App'
+}
 
 checkstyle {
     toolVersion = '8.45' // Check for the latest version compatible with your setup

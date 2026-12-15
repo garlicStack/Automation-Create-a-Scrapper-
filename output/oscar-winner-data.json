@@ -1,0 +1,211 @@
+[ {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2015,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2015,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2015,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2015,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2015,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2014,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2014,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2014,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2014,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309907,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2014,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2013,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2013,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2013,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2013,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2013,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2012,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2012,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2012,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2012,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2012,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2011,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2011,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2011,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2011,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2011,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : true,
+  "Awards" : 2,
+  "Year" : 2010,
+  "Title" : "Spotlight",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 6,
+  "Year" : 2010,
+  "Title" : "Mad Max: Fury Road",
+  "Nomination" : 10
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 3,
+  "Year" : 2010,
+  "Title" : "The Revenant",
+  "Nomination" : 12
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2010,
+  "Title" : "Bridge of Spies",
+  "Nomination" : 6
+}, {
+  "Epoch Time of Scrape" : 1797309908,
+  "isWinner" : false,
+  "Awards" : 1,
+  "Year" : 2010,
+  "Title" : "The Big Short",
+  "Nomination" : 5
+} ]
